@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Визуализация погодных данных</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Визуализация погодных данных</h1>
+        
+        <div class="form-container">
+            <form id="weatherForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fromInput">Начало интервала:</label>
+                        <input type="datetime-local" id="fromInput" name="from">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="toInput">Конец интервала:</label>
+                        <input type="datetime-local" id="toInput" name="to">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="groupHoursInput">Шаг группировки (часы):</label>
+                        <input type="number" id="groupHoursInput" name="group_hours" min="1" max="6" value="4">
+                    </div>
+                </div>
+                
+                <button type="submit">Получить данные</button>
+            </form>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+        
+        <div id="loading" class="loading">
+            <p>⏳ Загрузка данных...</p>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="weatherChart"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

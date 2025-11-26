@@ -1,0 +1,22 @@
+{
+    "name": "weather-data-visualization/api",
+    "description": "Weather data visualization API with PHP backend",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5",
+        "giorgiosironi/eris": "^0.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "WeatherApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WeatherApi\\Tests\\": "tests/"
+        }
+    }
+}
